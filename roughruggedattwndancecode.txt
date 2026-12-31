@@ -1,5 +1,5 @@
 // ============================================================================
-//  MAHARAJA POLYTECHNIC COLLEGE, S V MANGALAM
+//  
 //  E-GOVERNANCE CIRCULAR (NOV 2026 - MAR 2027)
 //  17-STUDENT, 8-PERIOD ATTENDANCE REGISTER (P = BLUE, A = RED)
 //  Platform : APDE (Android Processing Development Environment) / Processing 3-4
